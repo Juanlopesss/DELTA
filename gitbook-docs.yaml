@@ -15,7 +15,7 @@ site:
           path: home
           default: true
           content:
-            directory: ./home
+            directory: null
             language: pt
     - type: section
       key: section-2
@@ -29,7 +29,7 @@ site:
           path: documentation
           default: true
           content:
-            directory: ./documentation
+            directory: null
     - type: section
       key: section-3
       title: API Reference
@@ -42,7 +42,7 @@ site:
           path: api-reference
           default: true
           content:
-            directory: ./api-reference
+            directory: null
     - type: section
       key: section-4
       title: Changelog
@@ -55,7 +55,7 @@ site:
           path: changelog
           default: true
           content:
-            directory: ./changelog
+            directory: null
     - type: section
       key: section-5
       title: Help Center
@@ -68,7 +68,7 @@ site:
           path: help-center
           default: true
           content:
-            directory: ./help-center
+            directory: null
     - type: section
       key: section-6
       title: Imported content
@@ -94,4 +94,4 @@ site:
           default: true
           draft: true
           content:
-            directory: ./imported-content-1/imported-content
+            directory: null
